@@ -1,0 +1,6 @@
+{
+  "name": "PLANT CARE",
+  "description": "Smart plant care management, watering and fertilizer reminders, AI leaf disease detection, and downloadable code file export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
